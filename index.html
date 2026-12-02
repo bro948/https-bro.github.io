@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ilyess Ben Moumen — Portfolio BTS SIO SISR</title>
+  <meta name="description" content="Portfolio d'Ilyess Ben Moumen : BTS SIO option SISR en alternance chez CELSA Sorbonne Université. Missions, projet réseau, formation et tableau de synthèse des compétences.">
+  <meta name="theme-color" content="#0A1020">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233B82F6'/%3E%3Cstop offset='1' stop-color='%2306B6D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' fill='white' text-anchor='middle'%3EIB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- ================= EN-TÊTE ================= -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#top" class="brand">
+        <span class="brand-badge">IB</span>
+        <span class="brand-name">Ilyess Ben Moumen</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#synthese">Synthèse</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= ACCUEIL ================= -->
+    <section class="hero" id="top">
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="pill reveal"><span class="pulse"></span>BTS SIO · option SISR · en alternance</p>
+          <h1 class="reveal" style="--d:1">Ilyess<br><span class="grad">Ben Moumen</span></h1>
+          <p class="hero-lead reveal" style="--d:2">
+            Assistance et support utilisateur chez <strong>CELSA Sorbonne Université</strong>,
+            en BTS SIO option SISR à <strong>H3 Hitema</strong>. J'apprends à installer, maintenir
+            et sécuriser les infrastructures, entre le terrain et la formation.
+          </p>
+          <div class="hero-actions reveal" style="--d:3">
+            <a class="btn btn-primary" href="#projets">
+              Découvrir mes projets
+              <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-glass" href="#contact">Me contacter</a>
+          </div>
+        </div>
+
+        <aside class="id-card reveal" style="--d:2" aria-label="Carte de profil">
+          <div class="id-top">
+            <!-- Pour mettre ta photo : remplace "IB" par <img src="photo.jpg" alt="Ilyess Ben Moumen"> -->
+            <div class="avatar">IB</div>
+            <div>
+              <strong>Ilyess Ben Moumen</strong>
+              <span>Support utilisateur · alternance</span>
+            </div>
+          </div>
+          <dl class="id-list">
+            <div><dt>Formation</dt><dd>BTS SIO — SISR</dd></div>
+            <div><dt>École</dt><dd>H3 Hitema · Paris 15<sup>e</sup></dd></div>
+            <div><dt>Entreprise</dt><dd>CELSA Sorbonne Université</dd></div>
+            <div><dt>Rythme</dt><dd>3 j / semaine en entreprise</dd></div>
+          </dl>
+          <p class="id-status"><span class="dot"></span>En poste · assistance &amp; support</p>
+        </aside>
+      </div>
+
+      <div class="container">
+        <ul class="stats">
+          <li class="reveal" style="--d:1"><strong>3 j</strong><span>par semaine en entreprise</span></li>
+          <li class="reveal" style="--d:2"><strong>9</strong><span>missions au quotidien</span></li>
+          <li class="reveal" style="--d:3"><strong>4</strong><span>projets réalisés en formation</span></li>
+          <li class="reveal" style="--d:4"><strong>1</strong><span>projet réseau en entreprise</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= À PROPOS ================= -->
+    <section class="section" id="apropos">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <p class="kicker">À propos</p>
+          <h2>Entre le terrain et la formation</h2>
+          <p class="lead">
+            Je prépare un <strong>BTS SIO</strong> (Services informatiques aux organisations), option
+            <strong>SISR</strong> (Solutions d'infrastructure, systèmes et réseaux), au centre de formation
+            H3 Hitema, à Paris 15<sup>e</sup>.
+          </p>
+          <p>
+            En parallèle, je suis en alternance chez <strong>CELSA Sorbonne Université</strong>, où j'occupe
+            un poste d'assistance et de support utilisateur. Au quotidien, j'accompagne les utilisateurs,
+            je diagnostique et résous les incidents matériels, logiciels et réseau, et je participe à la
+            maintenance du parc informatique.
+          </p>
+          <p>
+            Ce portfolio rassemble mes missions, mes réalisations et les compétences du référentiel
+            BTS SIO que je mobilise en entreprise comme en formation.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal" style="--d:1">
+            <span class="tl-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v5"/></svg>
+            </span>
+            <div class="tl-card">
+              <p class="tl-label">Formation</p>
+              <h3>BTS SIO — option SISR</h3>
+              <p class="tl-place">H3 Hitema · Paris 15<sup>e</sup></p>
+              <p class="tl-desc">Services informatiques aux organisations, option Solutions d'infrastructure, systèmes et réseaux.</p>
+            </div>
+          </li>
+          <li class="reveal" style="--d:2">
+            <span class="tl-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M4 21V6l8-3 8 3v15"/><path d="M9.5 21v-5h5v5"/><path d="M8.5 8.5h.01M12 8.5h.01M15.5 8.5h.01M8.5 12h.01M12 12h.01M15.5 12h.01"/><path d="M2.5 21h19"/></svg>
+            </span>
+            <div class="tl-card">
+              <p class="tl-label">Alternance</p>
+              <h3>Assistance et support utilisateur</h3>
+              <p class="tl-place">CELSA Sorbonne Université</p>
+              <p class="tl-desc">École de Sorbonne Université consacrée aux sciences de l'information et de la communication. 3 jours par semaine en entreprise.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= MISSIONS ================= -->
+    <section class="section section-soft" id="missions">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Alternance · CELSA Sorbonne Université</p>
+          <h2>Mes missions au quotidien</h2>
+          <p>
+            Accompagner les utilisateurs et assurer le bon fonctionnement de leur environnement
+            informatique, de la prise en charge d'un incident jusqu'à sa résolution et son suivi.
+          </p>
+        </header>
+
+        <div class="missions">
+          <article class="mission reveal" style="--d:1">
+            <div class="mission-top">
+              <span class="mission-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1.2-1.6 2-4 2h-2"/></svg>
+              </span>
+              <span class="mission-num">01</span>
+            </div>
+            <h3>Support aux utilisateurs</h3>
+            <ul class="checks">
+              <li>Assurer l'assistance informatique en identifiant et en résolvant les problèmes techniques du quotidien</li>
+              <li>Accompagner les utilisateurs dans l'utilisation des outils informatiques</li>
+              <li>Sensibiliser les utilisateurs aux bonnes pratiques informatiques</li>
+            </ul>
+          </article>
+
+          <article class="mission reveal" style="--d:2">
+            <div class="mission-top">
+              <span class="mission-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              </span>
+              <span class="mission-num">02</span>
+            </div>
+            <h3>Postes &amp; périphériques</h3>
+            <ul class="checks">
+              <li>Installer, configurer et mettre à jour les postes informatiques</li>
+              <li>Configurer les périphériques : imprimantes, écrans, claviers et autres équipements</li>
+              <li>Participer à la maintenance préventive et corrective du matériel informatique</li>
+            </ul>
+          </article>
+
+          <article class="mission reveal" style="--d:3">
+            <div class="mission-top">
+              <span class="mission-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg>
+              </span>
+              <span class="mission-num">03</span>
+            </div>
+            <h3>Diagnostic &amp; incidents</h3>
+            <ul class="checks">
+              <li>Diagnostiquer et résoudre les problèmes matériels et logiciels</li>
+              <li>Résoudre les problèmes de connexion réseau et Internet</li>
+              <li>Assurer le suivi des incidents et proposer des solutions adaptées</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJETS ================= -->
+    <section class="section" id="projets">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Projets</p>
+          <h2>Mes réalisations</h2>
+          <p>
+            Un projet mené en entreprise chez CELSA Sorbonne Université et des travaux pratiques
+            réalisés en formation à H3 Hitema.
+          </p>
+        </header>
+
+        <!-- ----- Projet en entreprise ----- -->
+        <div class="sub-head reveal">
+          <p class="sub-badge">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V6l8-3 8 3v15"/><path d="M9.5 21v-5h5v5"/><path d="M8.5 8.5h.01M12 8.5h.01M15.5 8.5h.01M8.5 12h.01M12 12h.01M15.5 12h.01"/><path d="M2.5 21h19"/></svg>
+            En entreprise · CELSA Sorbonne Université
+          </p>
+          <span class="sub-line" aria-hidden="true"></span>
+          <span class="sub-count">1 projet</span>
+        </div>
+
+        <article class="case reveal">
+          <div class="case-visual">
+            <svg class="topo" viewBox="0 0 480 330" role="img" aria-label="Illustration d'un schéma réseau type : Internet, routeur et pare-feu, commutateur, puis postes, imprimantes, Wi-Fi et serveurs">
+              <g class="topo-links">
+                <path d="M240 58 V102"/>
+                <path d="M240 142 V186"/>
+                <path d="M240 226 V249 H66 V272"/>
+                <path d="M240 226 V249 H182 V272"/>
+                <path d="M240 226 V249 H298 V272"/>
+                <path d="M240 226 V249 H414 V272"/>
+              </g>
+              <g class="topo-packets">
+                <path pathLength="100" d="M240 58 V102" style="animation-delay:0s"/>
+                <path pathLength="100" d="M240 142 V186" style="animation-delay:.5s"/>
+                <path pathLength="100" d="M240 226 V249 H66 V272" style="animation-delay:1s"/>
+                <path pathLength="100" d="M240 226 V249 H182 V272" style="animation-delay:1.5s"/>
+                <path pathLength="100" d="M240 226 V249 H298 V272" style="animation-delay:2s"/>
+                <path pathLength="100" d="M240 226 V249 H414 V272" style="animation-delay:2.5s"/>
+              </g>
+              <g class="topo-node topo-cloud"><rect x="180" y="18" width="120" height="40" rx="20"/><text x="240" y="43">Internet</text></g>
+              <g class="topo-node topo-core"><rect x="160" y="102" width="160" height="40" rx="10"/><text x="240" y="127">Routeur / pare-feu</text></g>
+              <g class="topo-node topo-core"><rect x="175" y="186" width="130" height="40" rx="10"/><text x="240" y="211">Commutateur</text></g>
+              <g class="topo-node"><rect x="16" y="272" width="100" height="40" rx="10"/><text x="66" y="297">Postes</text></g>
+              <g class="topo-node"><rect x="132" y="272" width="100" height="40" rx="10"/><text x="182" y="297">Imprimantes</text></g>
+              <g class="topo-node"><rect x="248" y="272" width="100" height="40" rx="10"/><text x="298" y="297">Wi-Fi</text></g>
+              <g class="topo-node"><rect x="364" y="272" width="100" height="40" rx="10"/><text x="414" y="297">Serveurs</text></g>
+            </svg>
+            <p class="case-caption">Illustration — schéma type, sans données réelles</p>
+          </div>
+
+          <div class="case-body">
+            <div class="case-meta">
+              <span class="badge badge-wait"><span class="dot"></span>En cours</span>
+              <span class="tag">Microsoft Excel</span>
+              <span class="tag">Schémas réseau</span>
+            </div>
+            <h3 class="case-title">Cartographie du réseau de l'entreprise</h3>
+            <p class="case-context">
+              Réaliser la cartographie du réseau afin de disposer d'une documentation claire et à jour
+              de l'infrastructure : un appui pour le support, le dépannage et les évolutions futures.
+            </p>
+
+            <h4>Démarche</h4>
+            <ol class="process">
+              <li>
+                <span class="process-num">1</span>
+                <h3>Recenser</h3>
+                <p>Identifier les équipements et les liaisons qui composent le réseau.</p>
+              </li>
+              <li>
+                <span class="process-num">2</span>
+                <h3>Schématiser</h3>
+                <p>Représenter l'architecture du réseau sous forme de schémas lisibles.</p>
+              </li>
+              <li>
+                <span class="process-num">3</span>
+                <h3>Documenter</h3>
+                <p>Consigner l'inventaire et les informations associées dans des tableaux Excel.</p>
+              </li>
+            </ol>
+
+            <h4>Livrables</h4>
+            <div class="deliverables">
+              <div class="deliverable">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg>
+                <div>
+                  <strong>Schémas du réseau</strong>
+                  <span>Vue d'ensemble de l'architecture et des interconnexions.</span>
+                </div>
+              </div>
+              <div class="deliverable">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M3 14.5h18M9 4v16"/></svg>
+                <div>
+                  <strong>Tableaux Excel</strong>
+                  <span>Inventaire structuré des équipements et de leurs caractéristiques.</span>
+                </div>
+              </div>
+            </div>
+
+            <h4>Compétences mobilisées</h4>
+            <ul class="skill-chips">
+              <li><b>C1</b>Gérer le patrimoine informatique</li>
+              <li><b>C4</b>Travailler en mode projet</li>
+            </ul>
+
+            <p class="note">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+              Les schémas et données détaillés ne sont pas publiés ici, pour des raisons de confidentialité.
+            </p>
+          </div>
+        </article>
+
+        <!-- ----- Projets réalisés en formation ----- -->
+        <div class="sub-head sub-group reveal">
+          <p class="sub-badge sub-school">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v5"/></svg>
+            En formation · H3 Hitema
+          </p>
+          <span class="sub-line" aria-hidden="true"></span>
+          <span class="sub-count">4 travaux pratiques</span>
+        </div>
+
+        <div class="tp-grid">
+
+          <!-- TP 01 : GLPI + LAMP -->
+          <article class="tp reveal" style="--d:1">
+            <div class="tp-top">
+              <span class="tp-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>
+              </span>
+              <span class="tp-num">TP 01</span>
+            </div>
+            <h3>GLPI avec la pile LAMP</h3>
+            <p>
+              Lors de ce projet, j'ai découvert <strong>GLPI</strong>, un logiciel de gestion de parc informatique :
+              il permet de gérer le matériel et les demandes d'assistance des utilisateurs sous forme de tickets.
+              Pour le faire fonctionner, nous avons utilisé une architecture <strong>LAMP</strong>, avec pour objectif
+              un environnement permettant d'utiliser GLPI depuis un navigateur web.
+            </p>
+            <div class="tp-visual">
+              <p class="tp-label">Architecture LAMP</p>
+              <div class="lamp">
+                <div><b>L</b><strong>Linux</strong><span>Système d'exploitation</span></div>
+                <div><b>A</b><strong>Apache</strong><span>Serveur web</span></div>
+                <div><b>M</b><strong>MySQL / MariaDB</strong><span>Base de données</span></div>
+                <div><b>P</b><strong>PHP</strong><span>Langage utilisé par GLPI</span></div>
+              </div>
+            </div>
+            <div class="tp-foot">
+              <p class="tp-tags"><span class="tag">Gestion de parc</span><span class="tag">Serveur web</span></p>
+              <p class="codes"><span class="codes-label">Compétences</span><abbr title="Gérer le patrimoine informatique">C1</abbr><abbr title="Mettre à disposition des utilisateurs un service informatique">C5</abbr></p>
+            </div>
+          </article>
+
+          <!-- TP 02 : Installation de Debian -->
+          <article class="tp reveal" style="--d:2">
+            <div class="tp-top">
+              <span class="tp-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M5 13l2.5-8h9L19 13"/><path d="M7 16.5h.01M11 16.5h.01"/></svg>
+              </span>
+              <span class="tp-num">TP 02</span>
+            </div>
+            <h3>Installation de Debian</h3>
+            <p>
+              Durant ce TP, j'ai appris à installer <strong>Debian</strong>, un système d'exploitation Linux libre
+              et gratuit, utilisé aussi bien sur des serveurs que sur des ordinateurs classiques. J'ai découvert
+              les différentes étapes de l'installation.
+            </p>
+            <div class="tp-visual">
+              <p class="tp-label">Étapes de l'installation</p>
+              <ol class="stepper">
+                <li><span>1</span>Langue</li>
+                <li><span>2</span>Réseau</li>
+                <li><span>3</span>Utilisateur</li>
+                <li><span>4</span>Partitionnement</li>
+              </ol>
+            </div>
+            <div class="tp-visual">
+              <p class="tp-label">À quoi sert Debian ?</p>
+              <ul class="checks two-col">
+                <li>Héberger des serveurs</li>
+                <li>Gérer des fichiers et des utilisateurs</li>
+                <li>Installer des logiciels</li>
+                <li>Administrer un système informatique</li>
+              </ul>
+            </div>
+            <div class="tp-foot">
+              <p class="tp-tags"><span class="tag">Linux</span><span class="tag">Système d'exploitation</span></p>
+              <p class="codes"><span class="codes-label">Compétences</span><abbr title="Mettre à disposition des utilisateurs un service informatique">C5</abbr></p>
+            </div>
+          </article>
+
+          <!-- TP 03 : Administration de base Debian -->
+          <article class="tp reveal" style="--d:1">
+            <div class="tp-top">
+              <span class="tp-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg>
+              </span>
+              <span class="tp-num">TP 03</span>
+            </div>
+            <h3>Administration de base d'un système Debian</h3>
+            <p>
+              Installer Debian, c'est mettre en place le système ; l'administrer, c'est apprendre à le gérer ensuite.
+              Dans ce TP, j'ai découvert les commandes Linux permettant de naviguer dans les dossiers, de gérer
+              les utilisateurs, d'installer des logiciels et de vérifier le fonctionnement des services.
+            </p>
+            <div class="tp-visual">
+              <div class="terminal">
+                <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>debian — terminal</span></div>
+                <ul class="term-lines">
+                  <li><code>pwd</code><span>Afficher le dossier actuel</span></li>
+                  <li><code>ls</code><span>Afficher les fichiers</span></li>
+                  <li><code>cd</code><span>Changer de dossier</span></li>
+                  <li><code>mkdir</code><span>Créer un dossier</span></li>
+                  <li><code>sudo apt update</code><span>Actualiser la liste des paquets</span></li>
+                  <li><code>sudo apt upgrade</code><span>Mettre à jour les logiciels</span></li>
+                  <li><code>sudo adduser</code><span>Créer un utilisateur</span></li>
+                  <li><code>sudo systemctl status</code><span>Vérifier l'état d'un service</span></li>
+                  <li class="term-cursor" aria-hidden="true"><code></code></li>
+                </ul>
+              </div>
+            </div>
+            <div class="tp-foot">
+              <p class="tp-tags"><span class="tag">Linux</span><span class="tag">Ligne de commande</span></p>
+              <p class="codes"><span class="codes-label">Compétences</span><abbr title="Gérer le patrimoine informatique">C1</abbr><abbr title="Mettre à disposition des utilisateurs un service informatique">C5</abbr></p>
+            </div>
+          </article>
+
+          <!-- TP 04 : DNS sous Windows Server -->
+          <article class="tp reveal" style="--d:2">
+            <div class="tp-top">
+              <span class="tp-icon" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+              </span>
+              <span class="tp-num">TP 04</span>
+            </div>
+            <h3>Serveur DNS sous Windows Server</h3>
+            <p>
+              Le <strong>DNS</strong> (Domain Name System) traduit un nom de domaine en adresse IP : sans lui, il faudrait
+              retenir l'adresse IP de chaque serveur. Lors de ce TP, j'ai appris à installer et configurer le rôle DNS
+              sur <strong>Windows Server</strong> afin de permettre la résolution des noms de machines en adresses IP sur un réseau.
+            </p>
+            <div class="tp-visual">
+              <p class="tp-label">Principe de la résolution de noms</p>
+              <div class="dns">
+                <div class="dns-node"><span class="dns-k">Poste client</span><code>pc01.lab.local ?</code></div>
+                <span class="dns-arrow" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                <div class="dns-node dns-server"><span class="dns-k">Serveur DNS</span><strong>Windows Server</strong></div>
+                <span class="dns-arrow" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                <div class="dns-node"><span class="dns-k">Réponse</span><code>192.168.1.20</code></div>
+              </div>
+              <p class="tp-caption">Exemple : un nom de machine traduit en adresse IP.</p>
+            </div>
+            <div class="tp-visual">
+              <p class="tp-label">Étapes du TP</p>
+              <ol class="flow">
+                <li>Installer le rôle DNS</li>
+                <li>Créer une zone DNS</li>
+                <li>Ajouter des enregistrements</li>
+                <li>Configurer la résolution des noms</li>
+                <li>Vérifier le fonctionnement</li>
+              </ol>
+            </div>
+            <div class="tp-foot">
+              <p class="tp-tags"><span class="tag">Windows Server</span><span class="tag">Services réseau</span></p>
+              <p class="codes"><span class="codes-label">Compétences</span><abbr title="Mettre à disposition des utilisateurs un service informatique">C5</abbr></p>
+            </div>
+          </article>
+
+        </div>
+
+        <article class="mini-project reveal">
+          <div class="mini-left">
+            <span class="mission-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/><path d="m9 13-2 2 2 2M15 13l2 2-2 2"/></svg>
+            </span>
+            <div>
+              <p class="tl-label">Réalisation personnelle</p>
+              <h3>Portfolio professionnel</h3>
+              <p>Conception de ce portfolio (HTML, CSS, JavaScript) pour présenter mon parcours et mes réalisations.</p>
+            </div>
+          </div>
+          <ul class="skill-chips">
+            <li><b>C6</b>Organiser son développement professionnel</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= FORMATION ================= -->
+    <section class="section section-soft" id="formation">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Formation · H3 Hitema</p>
+          <h2>Le programme du BTS SIO SISR</h2>
+          <p>
+            Un BTS préparé en alternance, qui associe enseignement technologique, cybersécurité
+            et administration des systèmes et des réseaux.
+          </p>
+        </header>
+
+        <div class="blocs">
+          <article class="bloc reveal" style="--d:1">
+            <span class="bloc-tag">Bloc 1 · Enseignement technologique</span>
+            <h3>Support et mise à disposition de services informatiques</h3>
+            <ul class="checks">
+              <li>Gestion du patrimoine informatique</li>
+              <li>Réponse aux incidents et aux demandes d'assistance et d'évolution</li>
+              <li>Développement de la présence en ligne de l'organisation</li>
+              <li>Travail en mode projet</li>
+              <li>Mise à disposition des utilisateurs d'un service informatique</li>
+              <li>Organisation de son développement professionnel</li>
+            </ul>
+          </article>
+
+          <article class="bloc bloc-feature reveal" style="--d:2">
+            <span class="bloc-tag">Bloc 2 · Option SISR</span>
+            <h3>Administration des systèmes et des réseaux</h3>
+            <ul class="checks">
+              <li>Conception d'une solution d'infrastructure</li>
+              <li>Installation, test et déploiement d'une solution d'infrastructure réseau</li>
+              <li>Exploitation, dépannage et supervision d'une solution d'infrastructure réseau</li>
+              <li>Cybersécurisation d'une infrastructure réseau, d'un système, d'un service</li>
+            </ul>
+          </article>
+
+          <article class="bloc reveal" style="--d:1">
+            <span class="bloc-tag">Bloc 3 · Cybersécurité</span>
+            <h3>Cybersécurité des services informatiques</h3>
+            <ul class="checks">
+              <li>Protection des données à caractère personnel</li>
+              <li>Préservation de l'identité numérique de l'organisation</li>
+              <li>Sécurisation des équipements et des usages des utilisateurs</li>
+              <li>Garantie de la disponibilité, de l'intégrité et de la confidentialité des services et des données face aux cyberattaques</li>
+            </ul>
+          </article>
+
+          <article class="bloc reveal" style="--d:2">
+            <span class="bloc-tag">Enseignement général</span>
+            <h3>Culture et méthodes</h3>
+            <ul class="checks">
+              <li>Culture générale et expression</li>
+              <li>Expression et communication en langue anglaise</li>
+              <li>Mathématiques pour l'informatique</li>
+              <li>Culture économique, juridique et managériale</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TABLEAU DE SYNTHÈSE ================= -->
+    <section class="section" id="synthese">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Tableau de synthèse</p>
+          <h2>Mes réalisations, compétence par compétence</h2>
+          <p>
+            Correspondance entre mes réalisations et les six compétences du bloc 1
+            « Support et mise à disposition de services informatiques ».
+          </p>
+        </header>
+
+        <div class="table-card reveal">
+          <table class="synth">
+            <thead>
+              <tr>
+                <th scope="col" class="col-left">Réalisation</th>
+                <th scope="col" class="col-left">Cadre</th>
+                <th scope="col"><abbr title="Gérer le patrimoine informatique">C1</abbr></th>
+                <th scope="col"><abbr title="Répondre aux incidents et aux demandes d'assistance et d'évolution">C2</abbr></th>
+                <th scope="col"><abbr title="Développer la présence en ligne de l'organisation">C3</abbr></th>
+                <th scope="col"><abbr title="Travailler en mode projet">C4</abbr></th>
+                <th scope="col"><abbr title="Mettre à disposition des utilisateurs un service informatique">C5</abbr></th>
+                <th scope="col"><abbr title="Organiser son développement professionnel">C6</abbr></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Cartographie du réseau de l'entreprise</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Assistance et accompagnement des utilisateurs</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Diagnostic et résolution d'incidents matériels, logiciels et réseau</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Installation, configuration et mise à jour des postes</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Configuration des périphériques</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Maintenance préventive et corrective du matériel</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Suivi des incidents et propositions de solutions</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Sensibilisation aux bonnes pratiques informatiques</th>
+                <td class="col-left"><span class="ctx">Entreprise</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">TP — GLPI avec la pile LAMP</th>
+                <td class="col-left"><span class="ctx ctx-school">Formation</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">TP — Installation de Debian</th>
+                <td class="col-left"><span class="ctx ctx-school">Formation</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">TP — Administration de base d'un système Debian</th>
+                <td class="col-left"><span class="ctx ctx-school">Formation</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">TP — Serveur DNS sous Windows Server</th>
+                <td class="col-left"><span class="ctx ctx-school">Formation</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Portfolio professionnel et veille technologique</th>
+                <td class="col-left"><span class="ctx ctx-school">Formation</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td class="no"><span class="sr-only">Non</span></td>
+                <td><span class="tick" aria-label="Compétence mobilisée">✓</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <dl class="legend reveal">
+          <div><dt>C1</dt><dd>Gérer le patrimoine informatique</dd></div>
+          <div><dt>C2</dt><dd>Répondre aux incidents et aux demandes d'assistance et d'évolution</dd></div>
+          <div><dt>C3</dt><dd>Développer la présence en ligne de l'organisation</dd></div>
+          <div><dt>C4</dt><dd>Travailler en mode projet</dd></div>
+          <div><dt>C5</dt><dd>Mettre à disposition des utilisateurs un service informatique</dd></div>
+          <div><dt>C6</dt><dd>Organiser son développement professionnel</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= VEILLE ================= -->
+    <section class="section section-soft" id="veille">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker">Veille technologique</p>
+          <h2>Linux et Debian</h2>
+          <p>
+            Ma veille consiste à suivre les évolutions du système d'exploitation Linux, notamment les
+            nouvelles versions de Debian, les mises à jour de sécurité et les nouveautés. L'objectif :
+            rester informé des changements et améliorer mes connaissances en administration système.
+          </p>
+        </header>
+
+        <!-- Pourquoi ce sujet + objectifs -->
+        <div class="veille-top">
+          <article class="vcard reveal" style="--d:1">
+            <span class="tp-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg>
+            </span>
+            <h3>Pourquoi ce sujet ?</h3>
+            <p>
+              J'ai déjà travaillé sur Debian en formation, avec l'<a href="#projets">installation et
+              l'administration de base d'un système Debian</a>. Cette veille me permet de faire le lien
+              entre mes recherches personnelles et mes TP.
+            </p>
+          </article>
+
+          <article class="vcard reveal" style="--d:2">
+            <p class="tp-label">Les objectifs de ma veille</p>
+            <ul class="goals">
+              <li class="goal">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>
+                Découvrir les nouvelles versions de Debian
+              </li>
+              <li class="goal">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-3M4 5v3h3"/><path d="M4 13a8 8 0 0 0 14.9 3M20 19v-3h-3"/></svg>
+                Comprendre l'importance des mises à jour
+              </li>
+              <li class="goal">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+                Suivre les failles de sécurité
+              </li>
+              <li class="goal">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+                Connaître les nouvelles fonctionnalités de Linux
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Actualité + mises à jour et sécurité -->
+        <div class="veille-main">
+          <article class="news reveal">
+            <div class="news-head">
+              <span class="badge badge-live"><span class="dot"></span>Actualité</span>
+              <span class="news-date">Source : debian.org · consultée le 2 décembre 2026</span>
+            </div>
+            <h3>Debian 13 « Trixie » et sa mise à jour 13.8</h3>
+            <ol class="news-timeline">
+              <li>
+                <time datetime="2025-08-09">9 août 2025</time>
+                <strong>Sortie de Debian 13 « Trixie »</strong>
+                <span>C'est la version stable actuelle de Debian.</span>
+              </li>
+              <li>
+                <time>Sept. 2025 → sept. 2026</time>
+                <strong>Mises à jour 13.1 à 13.7</strong>
+                <span>Une mise à jour corrective publiée environ tous les deux mois.</span>
+              </li>
+              <li class="current">
+                <time datetime="2026-11-21">21 novembre 2026</time>
+                <strong>Mise à jour 13.8</strong>
+                <span>Elle apporte surtout des corrections de sécurité, ainsi que des corrections de problèmes logiciels. Ce n'est pas une nouvelle version : il suffit de mettre à jour les paquets installés.</span>
+              </li>
+            </ol>
+            <div class="news-why">
+              <p class="tp-label">Pourquoi cette actualité est intéressante ?</p>
+              <p>
+                Elle montre que Debian continue d'évoluer. Les administrateurs système doivent suivre
+                les mises à jour pour maintenir leurs serveurs en bon état et limiter les risques de sécurité.
+              </p>
+            </div>
+            <a class="news-link" href="https://www.debian.org/News/2026/20261121" target="_blank" rel="noopener">
+              Lire l'annonce de Debian 13.8
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+
+          <article class="vcard reveal" style="--d:1">
+            <span class="tp-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Les mises à jour et la sécurité</h3>
+            <p>
+              Les mises à jour sont essentielles pour protéger un système Linux : elles corrigent les
+              failles de sécurité, résolvent certains bugs et améliorent les logiciels installés.
+            </p>
+            <div class="terminal">
+              <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>debian — terminal</span></div>
+              <ul class="term-lines stack">
+                <li><code>sudo apt update</code><span>Actualise la liste des paquets disponibles</span></li>
+                <li><code>sudo apt upgrade</code><span>Installe les mises à jour disponibles</span></li>
+                <li class="term-cursor" aria-hidden="true"><code></code></li>
+              </ul>
+            </div>
+            <p class="note-inline">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+              <span>Debian publie régulièrement des <strong>avis de sécurité</strong> pour informer les utilisateurs des vulnérabilités corrigées.</span>
+            </p>
+          </article>
+        </div>
+
+        <!-- Sources -->
+        <h3 class="veille-subtitle reveal">Les sources de ma veille</h3>
+        <div class="sources">
+          <a class="source reveal" style="--d:1" href="https://www.debian.org/News/" target="_blank" rel="noopener">
+            <span class="source-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M8 9h5M8 13h5"/></svg>
+            </span>
+            <span class="source-body">
+              <strong>Debian — Actualités</strong>
+              <span>Actualités et nouvelles versions</span>
+              <em>debian.org/News</em>
+            </span>
+            <svg class="ico source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="source reveal" style="--d:2" href="https://www.debian.org/security/" target="_blank" rel="noopener">
+            <span class="source-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M12 8v4M12 16h.01"/></svg>
+            </span>
+            <span class="source-body">
+              <strong>Debian Security</strong>
+              <span>Failles et correctifs de sécurité</span>
+              <em>debian.org/security</em>
+            </span>
+            <svg class="ico source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="source reveal" style="--d:3" href="https://www.kernel.org/" target="_blank" rel="noopener">
+            <span class="source-icon" aria-hidden="true">
+              <svg class="ico" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+            </span>
+            <span class="source-body">
+              <strong>Kernel.org</strong>
+              <span>Évolution du noyau Linux</span>
+              <em>kernel.org</em>
+            </span>
+            <svg class="ico source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-inner reveal">
+        <p class="kicker">Contact</p>
+        <h2>Échangeons</h2>
+        <p>Une question sur mon parcours ou mon alternance ? N'hésitez pas à me contacter.</p>
+        <div class="contact-actions">
+          <!-- À COMPLÉTER : remplace le lien LinkedIn -->
+          <a class="btn btn-light" href="mailto:ilyessbenmoumen@icloud.com">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            ilyessbenmoumen@icloud.com
+          </a>
+          <a class="btn btn-glass" href="#" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Ilyess Ben Moumen</span>
+      <a href="#top">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
